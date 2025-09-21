@@ -1,0 +1,16 @@
+../
+
+.vs
+.vscode
+.vsconfig
+Library/
+Logs/
+obj/
+Temp/
+*.csproj
+*.sln
+.vs/
+./Library/
+./UserSettings/
+/UserSettings
+
